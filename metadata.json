@@ -1,0 +1,7 @@
+{
+  "name": "LensOS - Sistema Operacional de Estúdio",
+  "description": "Um sistema operacional completo para fotógrafos e estúdios gerenciarem CRM, Orçamentos Inteligentes com IA, Galerias e Finanças.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
